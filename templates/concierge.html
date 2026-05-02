@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}Concierge{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Concierge Services</h1>
+    <p>Bespoke assistance at your fingertips.</p>
+</div>
+
+<section class="concierge-container">
+    <div class="contact-form-section">
+        <h2>Reach Out</h2>
+        <p>For inquiries regarding bespoke orders, repairs, or private viewings, please leave a message.</p>
+        <form class="contact-form" id="contact-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Inquiry Type</label>
+                <select id="subject">
+                    <option>Bespoke Request</option>
+                    <option>Product Inquiry</option>
+                    <option>Aftercare Service</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+    </div>
+
+    <div class="ai-stylist-section">
+        <div class="ai-header">
+            <h2>AI Personal Stylist</h2>
+            <p>Chat with our sophisticated assistant.</p>
+        </div>
+        <div class="chat-container">
+            <div class="chat-box" id="chat-box">
+                <div class="chat-message ai-message">
+                    <p>Welcome to our Concierge service. I am your personal stylist. How may I assist you with our luxury collection today?</p>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Ask for recommendations, prices..." autocomplete="off">
+                <button id="send-chat" class="btn-icon"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
